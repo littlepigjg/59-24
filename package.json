@@ -5,14 +5,22 @@
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",
-    "dev": "node server/index.js"
+    "dev": "node server/index.js",
+    "test": "jest"
   },
-  "keywords": ["mock", "data", "generator"],
+  "keywords": [
+    "mock",
+    "data",
+    "generator"
+  ],
   "author": "Dev Team",
   "license": "MIT",
   "dependencies": {
-    "express": "^4.18.2",
     "cors": "^2.8.5",
+    "express": "^4.18.2",
     "seedrandom": "^3.0.5"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
   }
 }
